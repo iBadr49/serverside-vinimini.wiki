@@ -8,7 +8,7 @@
 
 🔨 [Bouwen](https://github.com/iBadr49/Serverside-Vinimini/wiki/4.-Bouwen)
 
-🌐 [Integreren]()
+🌐 [Integreren](https://github.com/iBadr49/Serverside-Vinimini/wiki/5.-Integreren)
 
 💻 [Testen]()
 
